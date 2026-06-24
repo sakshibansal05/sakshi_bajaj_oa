@@ -5,6 +5,10 @@ const bfhlRoutes = require("./routes/bfhl.routes");
 
 const app = express();
 
+app.get("/", (req, res) => {
+  res.send("BFHL API Running");
+});
+
 app.use(cors());
 app.use(express.json());
 
